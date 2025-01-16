@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sudoku Notes Lite</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header>
+      <p class="tag">January 16, 2025</p>
+      <h1>Sudoku Notes Lite</h1>
+      <p>Use this board for pencil-marking and quick conflict detection while solving Sudoku.</p>
+    </header>
+
+    <section class="toolbar">
+      <button id="clear">Clear Board</button>
+      <button id="sample">Load Sample</button>
+      <span id="conflicts">Conflicts: 0</span>
+    </section>
+
+    <section id="board" class="board" aria-label="sudoku board"></section>
+
+    <p class="hint">Enter numbers 1-9. Invalid entries are ignored. Conflicts highlight in red.</p>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
